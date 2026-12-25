@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00FF9C"/>
+      <stop offset="1" stop-color="#1572B6"/>
+    </linearGradient>
+    <pattern id="rejilla" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#21262d" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Fondo y rejilla -->
+  <rect width="900" height="230" rx="14" fill="url(#bg)" stroke="#30363d"/>
+  <rect width="900" height="230" rx="14" fill="url(#rejilla)" opacity="0.5"/>
+
+  <!-- Barra de ventana -->
+  <rect x="1" y="1" width="898" height="34" rx="14" fill="#161b22"/>
+  <rect x="1" y="20" width="898" height="15" fill="#161b22"/>
+  <circle cx="24" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="18" r="6" fill="#27c93f"/>
+  <text x="450" y="23" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#8b949e">juanma@ASIR: ~</text>
+
+  <!-- Contenido -->
+  <text x="60" y="108" font-family="Consolas, 'Fira Code', monospace" font-size="20" fill="#00FF9C">$ whoami</text>
+  <rect x="160" y="88" width="10" height="20" fill="#00FF9C"/>
+  <text x="60" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Juanma</text>
+  <text x="60" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#8b949e">Administración de sistemas · Redes · Ciberseguridad</text>
+  <rect x="60" y="206" width="780" height="3" rx="2" fill="url(#acc)"/>
+</svg>
