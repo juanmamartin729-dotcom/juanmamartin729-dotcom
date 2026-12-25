@@ -63,7 +63,7 @@
 
 <div align="center">
 
-<img src="assets/f1" alt="Racha de contribuciones en GitHub" width="760"/>
+<img src="assets/racha.svg" alt="Racha de contribuciones en GitHub" width="760"/>
 
 </div>
 
