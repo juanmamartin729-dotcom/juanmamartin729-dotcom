@@ -41,38 +41,6 @@
 
 ---
 
-## 🔭 Proyectos destacados
-
-| Proyecto | Descripción | Tecnologías |
-|---|---|---|
-| [**honeypot-ssh**](https://github.com/juanmamartin729-dotcom/honeypot-ssh) | Trampa SSH con Cowrie en Docker, con red NAT aislada en VirtualBox y registro de intentos de acceso | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Ubuntu](https://img.shields.io/badge/-Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
-| [**P-ginaWebFinal**](https://github.com/juanmamartin729-dotcom/P-ginaWebFinal) | [Completa: qué hace la página web] | ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) |
-| [**IAW**](https://github.com/juanmamartin729-dotcom/IAW) | [Completa: práctica de Implantación de Aplicaciones Web] | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
-| [**UsandoGIT_en_ASO**](https://github.com/juanmamartin729-dotcom/UsandoGIT_en_ASO) | [Completa: práctica de Git en Administración de Sistemas] | ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
-
----
-
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=juanmamartin729-dotcom&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Lenguajes](https://github-readme-stats.vercel.app/api/top-langs/?username=juanmamartin729-dotcom&layout=compact&theme=tokyonight&hide_border=true)
-
-![Racha](https://streak-stats.demolab.com/?user=juanmamartin729-dotcom&theme=tokyonight&hide_border=true)
-
-![Actividad](https://github-readme-activity-graph.vercel.app/graph?username=juanmamartin729-dotcom&theme=tokyo-night&hide_border=true)
-
-</div>
-
----
-
-## 🏆 Trofeos
-
-![Trofeos](https://github-profile-trophy.vercel.app/?username=juanmamartin729-dotcom&theme=onedark&no-frame=true&column=7)
-
----
-
 ## 📫 Contacto
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juanmamartin729@gmail.com)
