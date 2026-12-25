@@ -63,10 +63,9 @@
 
 <div align="center">
 
-![Terminal](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=800&color=00FF9C&background=0D1117&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=170&lines=$+whoami;>+juanma;$+cat+perfil.txt;>+ASIR+·+Linux+·+Redes+·+Ciberseguridad;$+ls+proyectos/;>+honeypot-ssh++P-ginaWebFinal++IAW++UsandoGIT_en_ASO;$+status;>+Disponible+para+prácticas+🟢)
+<img src="assets/f1" alt="Racha de contribuciones en GitHub" width="760"/>
 
 </div>
----
 
 ##  Disponibilidad
 
