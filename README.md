@@ -23,13 +23,11 @@
 **Sistemas y redes**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![UNIX](https://img.shields.io/badge/Sistemas_UNIX-000000?style=for-the-badge&logo=linux&logoColor=white)
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
 ![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-
 **Contenedores y automatización**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -51,8 +49,6 @@
 |---|---|---|
 | [**honeypot-ssh**](https://github.com/juanmamartin729-dotcom/honeypot-ssh) | Trampa SSH con Cowrie en Docker, con red NAT aislada en VirtualBox y registro de intentos de acceso | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Ubuntu](https://img.shields.io/badge/-Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
 | [**P-ginaWebFinal**](https://github.com/juanmamartin729-dotcom/P-ginaWebFinal) | Página web desarrollada con HTML y CSS como proyecto final | ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) |
-| [**IAW**](https://github.com/juanmamartin729-dotcom/IAW) | Práctica de Implantación de Aplicaciones Web con Docker | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
-| [**UsandoGIT_en_ASO**](https://github.com/juanmamartin729-dotcom/UsandoGIT_en_ASO) | Práctica de uso de Git en Administración de Sistemas | ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
 
 ---
 
@@ -68,8 +64,8 @@
 
 ##  Disponibilidad
 
--  Abierto a prácticas en administración de sistemas o ciberseguridad
--  Spain · disponible para trabajo 
+- 💼 Abierto a prácticas en administración de sistemas o ciberseguridad
+- 📍 Spain · disponible para trabajo 
 ##  Contacto
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juanmamartin729@gmail.com)
