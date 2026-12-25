@@ -1,8 +1,12 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1572B6,100:00FF9C&height=180&section=header&text=Juanma&fontSize=70&fontColor=ffffff&fontAlignY=40&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=slice&color=0:0d1117,60:00FF9C,100:1572B6&height=200&section=header&text=%3E_%20juanma&fontSize=64&fontColor=ffffff&fontAlignY=40&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=90&lines=Estudiante+de+ASIR+🎓;Administración+de+sistemas+y+redes+🖧)](https://github.com/juanmamartin729-dotcom)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=120&lines=Estudiante+de+ASIR+🎓;Administración+de+sistemas+y+redes+🖧;Ciberseguridad+defensiva+🛡️;Linux+·+Docker+·+Bash+🐧)](https://github.com/juanmamartin729-dotcom)
+
+**Systems administrator en formación** · Spain 🇪🇸
+
+</div>
 
 **Systems administrator en formación** · Spain 🇪🇸
 
@@ -59,10 +63,9 @@
 
 <div align="center">
 
-![Racha](https://streak-stats.demolab.com/?user=juanmamartin729-dotcom&theme=tokyonight&hide_border=true)
+![Terminal](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=800&color=00FF9C&background=0D1117&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=170&lines=$+whoami;>+juanma;$+cat+perfil.txt;>+ASIR+·+Linux+·+Redes+·+Ciberseguridad;$+ls+proyectos/;>+honeypot-ssh++P-ginaWebFinal++IAW++UsandoGIT_en_ASO;$+status;>+Disponible+para+prácticas+🟢)
 
 </div>
-
 ---
 
 ##  Disponibilidad
