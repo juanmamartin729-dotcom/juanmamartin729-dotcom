@@ -8,17 +8,17 @@
 
 ---
 
-## 👨‍💻 Sobre mí
+##  Sobre mí
 
-- 🎓 Estudiando **ASIR** (Administración de Sistemas Informáticos en Red)
-- 🐧 Me interesan **Linux**, la administración de servidores y las redes
-- 🛡️ Aprendiendo **ciberseguridad defensiva**: honeypots, análisis de registros y hardening
-- 📚 Documento mis prácticas en GitHub para tenerlas organizadas y reproducibles
-- 🌱 Ahora mismo: montando laboratorios virtuales y automatizando tareas con Bash
+-  Estudiando **ASIR** (Administración de Sistemas Informáticos en Red)
+-  Me interesan **Linux**, la administración de servidores y las redes
+-  Aprendiendo **ciberseguridad defensiva**: honeypots, análisis de registros y hardening
+-  Documento mis prácticas en GitHub para tenerlas organizadas y reproducibles
+-  Ahora mismo: montando laboratorios virtuales y automatizando tareas con Bash
 
 ---
 
-## 🧰 Tecnologías
+##  Tecnologías
 
 **Sistemas y redes**
 
@@ -41,7 +41,7 @@
 
 ---
 
-## 📫 Contacto
+##  Contacto
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juanmamartin729@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/juanmamartin729-dotcom)
