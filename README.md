@@ -8,10 +8,6 @@
 
 </div>
 
-**Systems administrator en formación** · Spain 🇪🇸
-
-</div>
-
 ---
 
 ##  Sobre mí
