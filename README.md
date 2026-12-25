@@ -14,7 +14,7 @@
 -  Me interesan **Linux**, la administración de servidores y las redes
 -  Aprendiendo **ciberseguridad defensiva**: honeypots, análisis de registros y hardening
 -  Documento mis prácticas en GitHub para tenerlas organizadas y reproducibles
--  Ahora mismo: montando laboratorios virtuales y automatizando tareas con Bash
+-  Ahora mismo: Organizando y estableciendo mi proyecto final de ASIR
 
 ---
 
