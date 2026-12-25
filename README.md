@@ -2,7 +2,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1572B6,100:00FF9C&height=180&section=header&text=Juanma&fontSize=70&fontColor=ffffff&fontAlignY=40&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=90&lines=Hola%2C+soy+Juanma+👋;Estudiante+de+ASIR+🎓;Administración+de+sistemas+y+redes+🖧;Ciberseguridad+defensiva+🛡️;Linux+·+Docker+·+Bash+🐧)](https://github.com/juanmamartin729-dotcom)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=90&lines=Estudiante+de+ASIR+🎓;Administración+de+sistemas+y+redes+🖧;Ciberseguridad+defensiva+🛡️;Linux+·+Docker+·+Bash+🐧)](https://github.com/juanmamartin729-dotcom)
 
 **Systems administrator en formación** · Spain 🇪🇸
 
