@@ -2,7 +2,7 @@
 
 <img src="cabecera.svg" alt="Cabecera de Juanma" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=120&lines=Estudiante+de+ASIR+🎓;Administración+de+sistemas+y+redes+🖧)](https://github.com/juanmamartin729-dotcom)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=120&lines=Estudiante+de+ASIR+;Administración+de+sistemas+y+redes+🖧)](https://github.com/juanmamartin729-dotcom)
 
 **Systems administrator en formación** · Spain 🇪🇸
 
