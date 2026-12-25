@@ -1,2 +1,36 @@
-holaa
-soy algo mas
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="170" viewBox="0 0 760 170">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="barra" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00FF9C"/>
+      <stop offset="100%" stop-color="#1572B6"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="758" height="168" rx="16" fill="url(#fondo)" stroke="#30363d"/>
+
+  <!-- Título -->
+  <text x="30" y="42" font-family="Fira Code, Consolas, monospace" font-size="16" fill="#00FF9C">$ git log --streak</text>
+  <text x="730" y="42" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#8b949e">18 dic 2025 → hoy</text>
+
+  <!-- Columna 1: contribuciones totales -->
+  <text x="30" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">61</text>
+  <text x="30" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#8b949e">Contribuciones totales</text>
+  <rect x="30" y="126" width="200" height="8" rx="4" fill="#21262d"/>
+  <rect x="30" y="126" width="200" height="8" rx="4" fill="url(#barra)"/>
+
+  <!-- Columna 2: racha actual -->
+  <text x="280" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">1</text>
+  <text x="280" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#8b949e">Racha actual · 25 dic</text>
+  <rect x="280" y="126" width="200" height="8" rx="4" fill="#21262d"/>
+  <rect x="280" y="126" width="50" height="8" rx="4" fill="url(#barra)"/>
+
+  <!-- Columna 3: racha más larga -->
+  <text x="530" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">4</text>
+  <text x="530" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#8b949e">Racha más larga · 8 al 11 feb</text>
+  <rect x="530" y="126" width="200" height="8" rx="4" fill="#21262d"/>
+  <rect x="530" y="126" width="200" height="8" rx="4" fill="url(#barra)"/>
+</svg>
