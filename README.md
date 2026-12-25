@@ -1,6 +1,8 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Hola%2C+soy+Juanma+👋;Estudiante+de+ASIR+🎓;Redes+%C2%B7+Linux+%C2%B7+Ciberseguridad+🔐;Automatizando+y+documentando+lo+que+aprendo+⚙️)](https://github.com/juanmamartin729-dotcom)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1572B6,100:00FF9C&height=180&section=header&text=Juanma&fontSize=70&fontColor=ffffff&fontAlignY=40&animation=fadeIn)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=90&lines=Hola%2C+soy+Juanma+👋;Estudiante+de+ASIR+🎓;Administración+de+sistemas+y+redes+🖧;Ciberseguridad+defensiva+🛡️;Linux+·+Docker+·+Bash+🐧)](https://github.com/juanmamartin729-dotcom)
 
 **Systems administrator en formación** · Spain 🇪🇸
 
@@ -28,6 +30,7 @@
 ![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+
 **Contenedores y automatización**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
