@@ -58,8 +58,7 @@
 ##  Estadísticas de GitHub
 
 <div align="center">
-<img src="racha.svg" alt="Racha de contribuciones en GitHub" width="760"/>
-</div>
+<img src="racha.svg?v=2" alt="Racha de contribuciones en GitHub" width="760"/></div>
 
 ##  Disponibilidad
 
