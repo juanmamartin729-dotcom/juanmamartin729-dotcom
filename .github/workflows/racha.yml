@@ -20,27 +20,36 @@ jobs:
         run: |
           python3 - <<'EOF'
           import json, os, urllib.request
-          from datetime import datetime, timezone
+          from datetime import date, datetime, timedelta, timezone
 
           user = "juanmamartin729-dotcom"
-          start = "2025-12-18"
-          today = datetime.now(timezone.utc).date().isoformat()
+          start = date(2025, 12, 18)
+          today = datetime.now(timezone.utc).date()
 
           q = """query($u: String!, $f: DateTime!, $t: DateTime!) {
             user(login: $u) { contributionsCollection(from: $f, to: $t) {
               contributionCalendar { weeks { contributionDays { date contributionCount } } } } } }"""
-          body = {"query": q, "variables": {"u": user,
-                  "f": start + "T00:00:00Z", "t": today + "T23:59:59Z"}}
-          req = urllib.request.Request("https://api.github.com/graphql",
-                data=json.dumps(body).encode(),
-                headers={"Authorization": "bearer " + os.environ["GH_TOKEN"]})
-          data = json.load(urllib.request.urlopen(req))
-          cal = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
 
-          days = [(d["date"], d["contributionCount"])
-                  for w in cal["weeks"] for d in w["contributionDays"]
-                  if start <= d["date"] <= today]
-          days.sort()
+          def fetch(a, b):
+              body = {"query": q, "variables": {"u": user,
+                      "f": a.isoformat() + "T00:00:00Z", "t": b.isoformat() + "T23:59:59Z"}}
+              req = urllib.request.Request("https://api.github.com/graphql",
+                    data=json.dumps(body).encode(),
+                    headers={"Authorization": "bearer " + os.environ["GH_TOKEN"]})
+              data = json.load(urllib.request.urlopen(req))
+              if "errors" in data:
+                  raise SystemExit(f"Error de la API: {data['errors']}")
+              cal = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+              return [(d["date"], d["contributionCount"])
+                      for w in cal["weeks"] for d in w["contributionDays"]]
+
+          # La API solo admite un año por consulta: partimos el rango en dos
+          mid = start + timedelta(days=364)
+          days = fetch(start, min(mid, today))
+          if today > mid:
+              days += fetch(mid + timedelta(days=1), today)
+
+          days = sorted(set((d, c) for d, c in days if start.isoformat() <= d <= today.isoformat()))
           counts = [c for _, c in days]
 
           total = sum(counts)
@@ -85,19 +94,4 @@ jobs:
             <rect x="280" y="126" width="200" height="8" rx="4" fill="#21262d"/>
             <rect x="280" y="126" width="{int(200 * cur / best) if best else 0}" height="8" rx="4" fill="url(#barra)"/>
 
-            <text x="530" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">{best}</text>
-            <text x="530" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#8b949e">Racha más larga</text>
-            <rect x="530" y="126" width="200" height="8" rx="4" fill="#21262d"/>
-            <rect x="530" y="126" width="{int(200 * min(best / 30, 1))}" height="8" rx="4" fill="url(#barra)"/>
-          </svg>
-          """
-
-          with open("racha.svg", "w", encoding="utf-8") as f:
-              f.write(svg)
-          print(f"total={total} actual={cur} mejor={best}")
-          EOF
-
-      - uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: Actualizar racha
-          file_pattern: racha.svg
+            <text x="530" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700"
